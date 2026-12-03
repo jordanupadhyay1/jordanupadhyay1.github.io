@@ -90,3 +90,7 @@
 .home-bottom {
   font-family: 'Inter', sans-serif !important;
 }
+
+body:has(.home) .md-sidebar--secondary {
+  display: none;
+}
