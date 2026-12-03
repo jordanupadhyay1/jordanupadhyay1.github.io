@@ -11,14 +11,14 @@ theme:
   palette:
     - scheme: default
       primary: white
-      accent: lime
+      accent: blue
       toggle:
         icon: material/brightness-4
         name: Switch to dark mode
 
     - scheme: slate
       primary: black
-      accent: lime
+      accent: blue
       toggle:
         icon: material/brightness-7
         name: Switch to light mode
