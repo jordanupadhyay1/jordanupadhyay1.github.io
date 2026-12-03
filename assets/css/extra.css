@@ -25,14 +25,14 @@
 }
 
 .md-typeset h1 {
-  font-size: 2rem;
+  font-size: 4rem;
   font-weight: 500;
   letter-spacing: -0.04em;
   margin-bottom: 0.35rem;
 }
 
 .md-typeset p {
-  font-size: 0.85rem;
+  font-size: 1rem;
   line-height: 1.8;
 }
 
