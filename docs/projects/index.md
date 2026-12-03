@@ -12,7 +12,7 @@ CHECKLIST FOR THIS PAGE:
 - [ ] Delete placeholder cards you don't need yet
 -->
 
-## Projects
+# Projects
 
 A selection of my geospatial projects. Click any card to see the full write-up.
 
