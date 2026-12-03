@@ -63,7 +63,7 @@
 
 /* Links */
 .md-typeset a {
-  color: #a6b18a;
+  color: #55b848;
   font-weight: 400;
   text-decoration: none;
   border-bottom: none;
@@ -71,7 +71,7 @@
 }
 
 .md-typeset a:hover {
-  color: #d0d9b8;
+  color: #90c79e;
   text-decoration: underline;
 }
 
