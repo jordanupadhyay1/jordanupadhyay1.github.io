@@ -11,6 +11,9 @@
 
 .md-header {
   display: block;
+  position: asbolute;
+  top: o;
+  right: 0;
   background: transparent;
   box-shadow: none;
 }
@@ -21,25 +24,18 @@
   display: none;
 }
 
-.md-header__inner {
-  justify-content: flex-end;
-}
-
 .md-header__title,
-.md-header__button.md-logo,
 .md-header__button[for="__drawer"],
+.md-header__button.md-logo,
 .md-search {
   display: none;
 }
 
-/* Standalone theme toggle */
-.md-header__button[for="__palette"] {
-  position: fixed;
-  top: 24px;
-  right: 32px;
-  z-index: 100;
-  color: var(--md-default-fg-color);
+/* Position sun/moon toggle */
+.md-header__button[for^="__palette"] {
   display: flex;
+  margin: 12px 24px;
+  color: var(--md-default-fg-color);
 }
 
 /* Page layout */
