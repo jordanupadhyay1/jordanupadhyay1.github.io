@@ -12,9 +12,6 @@ theme:
     - scheme: slate
       primary: black
       accent: lime
-  font:
-    text: Roboto
-    code: Roboto Mono
   features:
     - navigation.top
     - content.code.copy
