@@ -11,5 +11,5 @@ jordanupadhyay@proton.me
 
 ---
 
-[Projects](projects/index.md) · [CV](assets/Jordan-CV.pdf) · [GitHub](https://github.com/jordanupadhyay1) · [LinkedIn](https://linkedin.com/in/jordanupadhyay/)
+[About](about/index.md) · [Projects](projects/index.md) · [Experience](experience/index.md) · [Contact](contact/index.md)
 
