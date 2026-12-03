@@ -9,7 +9,6 @@ site_url: "https://jordanupadhyay1.github.io/"
 theme:
   name: material
   palette:
-    - media: "(prefers-color-scheme: light)"
       scheme: default
       primary: white
       accent: lime
@@ -17,7 +16,6 @@ theme:
         icon: material/weather-sunny
         name: Switch to dark mode
 
-    - media: "(prefers-color-scheme: dark)"
       scheme: slate
       primary: black
       accent: lime

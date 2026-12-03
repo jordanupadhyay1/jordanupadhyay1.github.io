@@ -2,10 +2,33 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
 /* Hide MkDocs navigation and footer */
-.md-header,
+/*.md-header,
 .md-tabs,
 .md-sidebar,
 .md-footer {
+  display: none;
+}*/
+
+.md-header {
+  display: block;
+  background: transparent;
+  box-shadow: none;
+}
+
+.md-tabs,
+.md-sidebar,
+.md-footer {
+  display: none;
+}
+
+.md-header__inner {
+  justify-content: flex-end;
+}
+
+.md-header__title,
+.md-header__button.md-logo,
+.md-header__button[for="__drawer"],
+.md-search {
   display: none;
 }
 
