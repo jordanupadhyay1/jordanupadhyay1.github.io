@@ -13,8 +13,8 @@ theme:
       primary: black
       accent: lime
   font:
-    text: Space Grotesk
-    code: Space Grotesk
+    text: IBM Plex Sans
+    code: Roboto Mono
   features:
     - navigation.top
     - content.code.copy
