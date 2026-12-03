@@ -97,12 +97,12 @@ body,
 }
 
 .md-typeset h2 {
-  font-size: 1rem;
+  font-size: 30px;
   font-weight: 600;
 }
 
 .md-typeset h3 {
-  font-size: 1.15rem;
+  font-size: 1rem;
   font-weight: 600;
 }
 
