@@ -59,6 +59,5 @@ nav:
       - All Projects: projects/index.md
       - Sample Project: projects/sample-project.md
       - Jupyter Notebook Project: projects/sample-notebook.ipynb
-  - Publications: publications.md
   - Experience: experience.md
   - Contact: contact.md

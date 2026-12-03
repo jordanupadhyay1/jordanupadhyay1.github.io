@@ -1,10 +1,4 @@
 
----
-hide:
-  - toc
-  - navigation
----
-
 # Jordan Upadhyay
 
 Designer · Spatial Design · Technology
