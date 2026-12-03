@@ -1,0 +1,5 @@
+git status
+git add .
+git commit -m "Update"
+git push
+mkdocs gh-deploy --force
