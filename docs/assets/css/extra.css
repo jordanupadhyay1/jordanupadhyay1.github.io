@@ -1,7 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
-/* Minimal personal homepage */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
+/* Hide MkDocs navigation and footer */
 .md-header,
 .md-tabs,
 .md-sidebar,
@@ -9,12 +9,14 @@
   display: none;
 }
 
+/* Page layout */
 .md-main__inner {
   max-width: none;
   margin: 0;
 }
 
-.md-content {
+.md-content,
+.md-content__inner {
   max-width: none;
 }
 
@@ -24,55 +26,26 @@
   padding: 18vh 32px 8vh;
 }
 
+/* Typography */
+.md-typeset {
+  font-family: 'Inter', sans-serif;
+}
+
 .md-typeset h1 {
-  font-size: 4rem;
-  font-weight: 500;
-  letter-spacing: -0.04em;
-  margin-bottom: 0.35rem;
-}
-
-.md-typeset p {
-  font-size: 1rem;
-  line-height: 1.8;
-}
-
-.md-typeset a {
-  color: #a6b18a;
-  text-decoration: none;
-  border-bottom: none;
-}
-
-.md-typeset a:hover {
-  color: #d0d9b8;
-  text-decoration: underline;
-}
-
-/* Main body and supporting text */
-.md-typeset h1 {
-  font-family: 'Inter', sans-serif !important;
   font-size: clamp(4.5rem, 11vw, 8.5rem);
   font-weight: 800;
-  letter-spacing: -0.01em;
+  line-height: 1.05;
+  letter-spacing: -0.07em;
+  margin-bottom: 0.5rem;
 }
 
-/* Headings */
 .md-typeset h2,
 .md-typeset h3,
 .md-typeset h4 {
-  font-family: 'Inter', sans-serif;
   font-weight: 500;
   letter-spacing: -0.04em;
 }
 
-/* Homepage name */
-.md-typeset h1 {
-  font-size: 2.1rem;
-  line-height: 1.2;
-  margin-bottom: 0.5rem;
-  letter-spacing: -0.055em;
-}
-
-/* Secondary headings */
 .md-typeset h2 {
   font-size: 1.5rem;
 }
@@ -81,19 +54,27 @@
   font-size: 1.15rem;
 }
 
-/* Paragraphs and supporting information */
 .md-typeset p {
-  font-family: 'Inter', sans-serif;
+  font-size: .85rem;
   font-weight: 400;
   line-height: 1.8;
 }
 
 /* Links */
 .md-typeset a {
+  color: #a6b18a;
   font-weight: 400;
+  text-decoration: none;
+  border-bottom: none;
   transition: color 0.2s ease;
-}*/
+}
 
+.md-typeset a:hover {
+  color: #d0d9b8;
+  text-decoration: underline;
+}
+
+/* Homepage elements */
 .home-name h1 {
   font-family: 'Inter', sans-serif !important;
   font-weight: 800;
