@@ -9,12 +9,15 @@ site_url: "https://jordanupadhyay1.github.io/"
 theme:
   name: material
   palette:
-    - scheme: default
-      primary: indigo
-      accent: blue
+    - scheme: slate
+      primary: black
+      accent: lime
   font:
     text: Roboto
     code: Roboto Mono
+  features:
+    - navigation.top
+    - content.code.copy
 
 # Custom styling
 extra_css:
