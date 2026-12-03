@@ -25,6 +25,10 @@
   justify-content: flex-end;
 }
 
+.md-header__option {
+  margin-left: auto;
+}
+
 .md-header__title,
 .md-header__button[for="__drawer"],
 .md-header__button.md-logo,
