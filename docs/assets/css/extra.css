@@ -22,11 +22,13 @@
 }
 
 .md-header__inner {
+  display: flex;
   justify-content: flex-end;
 }
 
 .md-header__option {
-  margin-left: auto;
+  position: absolute;
+  right: 24px;
 }
 
 .md-header__title,
