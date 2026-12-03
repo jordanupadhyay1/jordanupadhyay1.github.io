@@ -44,10 +44,11 @@
 .md-typeset h4 {
   font-weight: 500;
   letter-spacing: -0.04em;
+  margin-top: 0;
 }
 
 .md-typeset h2 {
-  font-size: 1.5rem;
+  font-size: 1.25rem;
 }
 
 .md-typeset h3 {
