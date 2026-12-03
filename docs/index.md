@@ -4,8 +4,7 @@ hide:
   - navigation
 ---
 
-# JORDAN 
-# UPADHYAY
+# JORDAN UPADHYAY
 
 ## Design · Technology · Creative Exploration
 
