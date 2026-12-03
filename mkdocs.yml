@@ -67,3 +67,12 @@ plugins:
   - meta
   - mkdocs-jupyter
 
+nav:
+  - Home: index.md
+  - About: about.md
+  - Projects:
+      - All Projects: projects/index.md
+      - Sample Project: projects/sample-project.md
+      - Jupyter Notebook Project: projects/sample-notebook.ipynb
+  - Experience: experience.md
+  - Contact: contact.md

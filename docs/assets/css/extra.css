@@ -165,3 +165,11 @@ body:has(.home) .md-sidebar--secondary {
   --md-typeset-color: #252923;
   --md-accent-fg-color: #64c261;
 }
+
+.md-tabs {
+  display: none;
+}
+
+.md-header__button.md-logo {
+  display: block;
+}
