@@ -60,7 +60,8 @@
 }
 
 .md-content__inner {
-  max-width: 760px;
+  /*max-width: 760px;*/
+  width: 100%;
   margin: 0 auto;
   padding: 18vh 32px 8vh;
 }
@@ -92,6 +93,7 @@ body,
   font-weight: 600;
   letter-spacing: -0.04em;
   margin-top: 0;
+  color: #444;
 }
 
 .md-typeset h2 {
@@ -111,7 +113,7 @@ body,
 
 /* Links */
 .md-typeset a {
-  color: var(--md-accent-fg-color);
+  color: color: #171717;
   font-weight: 400;
   text-decoration: none;
   border-bottom: none;
