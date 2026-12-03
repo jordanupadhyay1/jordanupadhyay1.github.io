@@ -116,6 +116,10 @@
 
 /* Minimal personal homepage */
 
+/* Geometric typography: Manrope + Inter */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap');
+
 .md-header,
 .md-tabs,
 .md-sidebar,
@@ -159,4 +163,58 @@
 .md-typeset a:hover {
   color: #d0d9b8;
   text-decoration: underline;
+}
+
+/* ========================================
+   TYPOGRAPHY
+   Manrope + Inter
+   ======================================== */
+
+/* Main body and supporting text */
+.md-typeset {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: -0.01em;
+}
+
+/* Headings */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+/* Homepage name */
+.md-typeset h1 {
+  font-size: 2.1rem;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.055em;
+}
+
+/* Secondary headings */
+.md-typeset h2 {
+  font-size: 1.5rem;
+}
+
+.md-typeset h3 {
+  font-size: 1.15rem;
+}
+
+/* Paragraphs and supporting information */
+.md-typeset p {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* Links */
+.md-typeset a {
+  font-weight: 400;
+  transition: color 0.2s ease;
 }
