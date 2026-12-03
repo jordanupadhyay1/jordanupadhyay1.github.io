@@ -13,15 +13,19 @@ theme:
       primary: white
       accent: lime
       toggle:
-        icon: material/weather-sunny
+        icon: material/brightness-4
         name: Switch to dark mode
 
       scheme: slate
       primary: black
       accent: lime
       toggle:
-        icon: material/weather-night
+        icon: material/brightness-7
         name: Switch to light mode
+
+font:
+  text: Inter
+  code: Roboto Mono
 
   features:
     - navigation.tabs            # Top-level nav items shown as horizontal tabs
