@@ -11,9 +11,6 @@
 
 .md-header {
   display: block;
-  position: asbolute;
-  top: o;
-  right: 0;
   background: transparent;
   box-shadow: none;
 }
@@ -24,6 +21,10 @@
   display: none;
 }
 
+.md-header__inner {
+  justify-content: flex-end;
+}
+
 .md-header__title,
 .md-header__button[for="__drawer"],
 .md-header__button.md-logo,
@@ -31,11 +32,12 @@
   display: none;
 }
 
-/* Position sun/moon toggle */
-.md-header__button[for^="__palette"] {
-  display: flex;
-  margin: 12px 24px;
+.md-typeset {
   color: var(--md-default-fg-color);
+}
+
+.md-typeset a {
+  color: var(--md-accent-fg-color);
 }
 
 /* Page layout */
