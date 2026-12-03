@@ -118,7 +118,7 @@
 
 /* Geometric typography: Manrope + Inter */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 .md-header,
 .md-tabs,
@@ -165,56 +165,214 @@
   text-decoration: underline;
 }
 
-/* ========================================
-   TYPOGRAPHY
-   Manrope + Inter
-   ======================================== */
 
-/* Main body and supporting text */
-.md-typeset {
-  font-family: 'Inter', sans-serif;
-  font-size: 0.875rem;
-  font-weight: 400;
-  line-height: 1.8;
-  letter-spacing: -0.01em;
+/* =========================================
+   HOMEPAGE — SPACE GROTESK / DM SANS
+   ========================================= */
+
+.home {
+  --home-bg: #191b19;
+  --home-text: #f0f0e9;
+  --home-muted: #999e94;
+  --home-accent: #a6b18a;
+  --home-line: #414640;
+
+  min-height: 78vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: 'DM Sans', sans-serif;
 }
 
-/* Headings */
-.md-typeset h1,
-.md-typeset h2,
-.md-typeset h3,
-.md-typeset h4 {
-  font-family: 'Manrope', sans-serif;
+/* Remove conventional documentation layout */
+
+body:has(.home) .md-header,
+body:has(.home) .md-tabs,
+body:has(.home) .md-sidebar,
+body:has(.home) .md-footer {
+  display: none;
+}
+
+body:has(.home) .md-main__inner {
+  max-width: none;
+  margin: 0;
+}
+
+body:has(.home) .md-content {
+  max-width: none;
+}
+
+body:has(.home) .md-content__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 42px 56px 32px;
+}
+
+/* Top metadata */
+
+.home-top,
+.home-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.home-top {
+  color: var(--home-muted);
+  font-size: 0.65rem;
   font-weight: 500;
-  letter-spacing: -0.04em;
+  letter-spacing: 0.12em;
 }
 
-/* Homepage name */
-.md-typeset h1 {
-  font-size: 2.1rem;
-  line-height: 1.2;
-  margin-bottom: 0.5rem;
-  letter-spacing: -0.055em;
+/* Main composition */
+
+.home-main {
+  padding: clamp(65px, 12vh, 125px) 0 75px;
 }
 
-/* Secondary headings */
-.md-typeset h2 {
-  font-size: 1.5rem;
+.home-name h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(4.5rem, 11vw, 8.5rem);
+  font-weight: 500;
+  line-height: 0.86;
+  letter-spacing: -0.085em;
+  color: var(--home-text);
+  margin: 0;
 }
 
-.md-typeset h3 {
-  font-size: 1.15rem;
+.home-name h1 span {
+  color: var(--home-text);
 }
 
-/* Paragraphs and supporting information */
-.md-typeset p {
-  font-family: 'Inter', sans-serif;
+.home-name h1 i {
+  color: var(--home-accent);
+  font-style: normal;
+}
+
+/* Description */
+
+.home-description {
+  display: flex;
+  gap: 17px;
+  align-items: stretch;
+  max-width: 410px;
+  margin: 42px 0 65px 5px;
+}
+
+.home-marker {
+  width: 3px;
+  flex-shrink: 0;
+  background: var(--home-accent);
+}
+
+.home-role {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--home-text);
+}
+
+.home-description p {
+  font-size: 0.85rem;
+  line-height: 1.75;
+  color: var(--home-muted);
+  margin: 5px 0 0;
+}
+
+/* Link rows */
+
+.home-links {
+  border-top: 1px solid var(--home-line);
+  max-width: 620px;
+}
+
+.home-links a {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  align-items: center;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--home-line);
+  color: var(--home-text) !important;
+  text-decoration: none !important;
+  transition: padding 0.25s ease, color 0.25s ease;
+}
+
+.home-links a:hover {
+  padding-left: 9px;
+  color: var(--home-accent) !important;
+}
+
+.home-links a > span:last-child {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.home-links b {
+  color: var(--home-accent);
   font-weight: 400;
-  line-height: 1.8;
 }
 
-/* Links */
-.md-typeset a {
-  font-weight: 400;
+.link-index {
+  color: var(--home-muted);
+  font-size: 0.65rem;
+  letter-spacing: 0.09em;
+}
+
+/* Bottom metadata */
+
+.home-bottom {
+  padding-top: 18px;
+  border-top: 1px solid var(--home-line);
+  color: var(--home-muted);
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+}
+
+.home-bottom div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.home-bottom a {
+  color: var(--home-muted) !important;
+  text-decoration: none !important;
   transition: color 0.2s ease;
+}
+
+.home-bottom a:hover {
+  color: var(--home-accent) !important;
+}
+
+@media (max-width: 600px) {
+  body:has(.home) .md-content__inner {
+    padding: 28px 24px;
+  }
+
+  .home {
+    min-height: 85vh;
+  }
+
+  .home-main {
+    padding: 85px 0 65px;
+  }
+
+  .home-name h1 {
+    font-size: clamp(4rem, 16vw, 6rem);
+  }
+
+  .home-description {
+    margin: 32px 0 50px 3px;
+  }
+
+  .home-links a {
+    grid-template-columns: 115px 1fr;
+  }
+
+  .home-top,
+  .home-bottom {
+    font-size: 0.58rem;
+  }
 }

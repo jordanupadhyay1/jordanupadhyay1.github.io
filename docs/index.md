@@ -1,7 +1,7 @@
 
 # Jordan Upadhyay
 
-Designer · Spatial Design · Technology
+Design · Technology · Creative Exploration
 
 A collection of work and explorations across design, visualization, data, and making.
 
