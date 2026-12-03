@@ -108,3 +108,11 @@
 .home-bottom {
   font-family: 'DM Sans', sans-serif !important;
 }
+
+/* Force Space Grotesk on the homepage name */
+body:has(.home) .home-name h1,
+body:has(.home) .home-name h1 *,
+body:has(.home) .md-typeset h1 {
+  font-family: 'Space Grotesk', sans-serif !important;
+  font-weight: 500 !important;
+}
