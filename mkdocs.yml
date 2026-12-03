@@ -25,6 +25,11 @@ theme:
         icon: material/weather-night
         name: Switch to light mode
 
+  features:
+    - navigation.tabs            # Top-level nav items shown as horizontal tabs
+    - navigation.top             # Back-to-top button when scrolling up
+    - content.code.copy          # Copy button on all code blocks
+
 # Custom styling
 extra_css:
   - assets/css/extra.css
