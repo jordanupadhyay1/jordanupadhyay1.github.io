@@ -65,18 +65,25 @@
   padding: 18vh 32px 8vh;
 }
 
+/* Page background */
+body,
+[data-md-color-scheme="default"] {
+  background-color: #fafaf8;
+}
+
 /* Typography */
 .md-typeset {
   font-family: 'Inter', sans-serif;
 }
 
 .md-typeset h1 {
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 800;
-  line-height: 1.05;
-  letter-spacing: -0.07em;
-  margin-bottom: 0.5rem;
-  color: var(--md-accent-fg-color);
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(5rem, 13vw, 10rem);
+  font-weight: 900;
+  line-height: .88;
+  letter-spacing: -0.085em;
+  margin-bottom: 1.5rem;
+  color: #171717;
 }
 
 .md-typeset h2,
@@ -123,7 +130,13 @@
   letter-spacing: -0.07em;
 }
 
-.home-description,
+.home-description {
+    font-size: 1.15rem;
+  line-height: 1.6;
+  color: #444;
+  font-weight: 400;
+}
+
 .home-links,
 .home-top,
 .home-bottom {
