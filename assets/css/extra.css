@@ -114,163 +114,49 @@
 } */
 
 
-/* ========================================
-   Jordan Upadhyay | Personal Website
-   Dark minimalist / editorial theme
-   ======================================== */
+/* Minimal personal homepage */
 
-:root {
-  --site-bg: #171918;
-  --site-surface: #222623;
-  --site-text: #f0f0e9;
-  --site-muted: #a7aaa1;
-  --site-accent: #a6b18a;
-  --site-border: #414640;
-
-  --md-default-bg-color: var(--site-bg);
-  --md-default-fg-color: var(--site-text);
-  --md-default-fg-color--light: var(--site-muted);
-  --md-default-fg-color--lighter: #777d75;
-
-  --md-primary-fg-color: var(--site-bg);
-  --md-primary-bg-color: var(--site-text);
-  --md-accent-fg-color: var(--site-accent);
-
-  --md-code-bg-color: var(--site-surface);
-}
-
-/* Main background */
-
-body,
-.md-container,
-.md-main {
-  background-color: var(--site-bg);
-}
-
-/* Header */
-
-.md-header {
-  background-color: var(--site-bg);
-  box-shadow: none;
-  border-bottom: 1px solid var(--site-border);
-}
-
-.md-header__title {
-  font-weight: 500;
-  letter-spacing: -0.02em;
-}
-
-/* Navigation */
-
-.md-tabs {
+.md-header,
+.md-tabs,
+.md-sidebar,
+.md-footer {
   display: none;
 }
 
-.md-nav__link {
-  font-size: 0.75rem;
-}
-
-.md-nav__link--active,
-.md-nav__link:hover {
-  color: var(--site-accent) !important;
-}
-
-/* Content layout */
-
 .md-main__inner {
-  max-width: 1100px;
+  max-width: none;
+  margin: 0;
 }
 
 .md-content {
-  max-width: 100%;
+  max-width: none;
 }
 
 .md-content__inner {
-  padding-top: 3rem;
-  padding-bottom: 5rem;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 18vh 32px 8vh;
 }
 
-/* Typography */
+.md-typeset h1 {
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  margin-bottom: 0.35rem;
+}
 
-.md-typeset {
-  color: var(--site-text);
+.md-typeset p {
   font-size: 0.85rem;
   line-height: 1.8;
 }
 
-.md-typeset h1 {
-  color: var(--site-text);
-  font-size: 2.5rem;
-  font-weight: 500;
-  letter-spacing: -0.045em;
-  line-height: 1.15;
-}
-
-.md-typeset h2 {
-  color: var(--site-text);
-  font-weight: 500;
-  letter-spacing: -0.025em;
-  margin-top: 3rem;
-}
-
-.md-typeset h3 {
-  color: var(--site-text);
-  font-weight: 500;
-}
-
-/* Links */
-
 .md-typeset a {
-  color: var(--site-text);
+  color: #a6b18a;
   text-decoration: none;
-  border-bottom: 1px solid var(--site-border);
-  transition: color 0.2s ease, border-color 0.2s ease;
+  border-bottom: none;
 }
 
 .md-typeset a:hover {
-  color: var(--site-accent);
-  border-color: var(--site-accent);
-}
-
-/* Horizontal rules */
-
-.md-typeset hr {
-  border-bottom-color: var(--site-border);
-}
-
-/* Code blocks */
-
-.md-typeset pre,
-.md-typeset code {
-  border-radius: 2px;
-}
-
-/* Footer */
-
-.md-footer {
-  background-color: var(--site-bg);
-  border-top: 1px solid var(--site-border);
-}
-
-.md-footer-meta {
-  background-color: var(--site-bg);
-}
-
-/* Remove unnecessary visual decoration */
-
-.md-typeset .admonition,
-.md-typeset details {
-  border-radius: 2px;
-}
-
-/* Mobile adjustments */
-
-@media screen and (max-width: 600px) {
-  .md-content__inner {
-    padding-top: 2rem;
-  }
-
-  .md-typeset h1 {
-    font-size: 2rem;
-  }
+  color: #d0d9b8;
+  text-decoration: underline;
 }
