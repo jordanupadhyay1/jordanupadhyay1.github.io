@@ -27,7 +27,7 @@
 }
 
 .md-header__button[for^="__palette"] {
-  position: aboslute;
+  position: absolute;
   right: 24px;
   margin: 0
 }
