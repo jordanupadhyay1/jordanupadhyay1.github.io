@@ -61,9 +61,9 @@
 
 .md-content__inner {
   /*max-width: 760px;*/
-  width: 100%;
+  max-widdth: 1000px;
   margin: 0 auto;
-  padding: 18vh 24px 8vh;
+  padding: 18vh 32px 8vh;
 }
 
 /* Page background */
