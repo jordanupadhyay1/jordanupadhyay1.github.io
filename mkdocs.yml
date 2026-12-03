@@ -8,20 +8,20 @@ site_url: "https://jordanupadhyay1.github.io/"
 # Theme
 theme:
   name: material
-  palette:
-    - scheme: default
-      primary: white
-      accent: lime
-      toggle:
-        icon: material/brightness-4
-        name: Switch to dark mode
+  # palette:
+  #  - scheme: default
+   #   primary: white
+    #  accent: lime
+     # toggle:
+      #  icon: material/brightness-4
+       # name: Switch to dark mode
 
-    - scheme: slate
-      primary: black
-      accent: lime
-      toggle:
-        icon: material/brightness-7
-        name: Switch to light mode
+  #  - scheme: slate
+   #   primary: black
+    #  accent: lime
+     # toggle:
+      #  icon: material/brightness-7
+       # name: Switch to light mode
 
 font:
   text: Inter
