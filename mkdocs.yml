@@ -9,14 +9,14 @@ site_url: "https://jordanupadhyay1.github.io/"
 theme:
   name: material
   palette:
-      scheme: default
+    - scheme: default
       primary: white
       accent: lime
       toggle:
         icon: material/brightness-4
         name: Switch to dark mode
 
-      scheme: slate
+    - scheme: slate
       primary: black
       accent: lime
       toggle:
