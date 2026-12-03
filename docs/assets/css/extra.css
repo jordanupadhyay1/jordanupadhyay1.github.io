@@ -63,7 +63,7 @@
   /*max-width: 760px;*/
   width: 100%;
   margin: 0 auto;
-  padding: 18vh 32px 8vh;
+  padding: 18vh 24px 8vh;
 }
 
 /* Page background */
@@ -144,6 +144,7 @@ body,
 .home-top,
 .home-bottom {
   font-family: 'Inter', sans-serif !important;
+  color: #444;
 }
 
 body:has(.home) .md-sidebar--secondary {
