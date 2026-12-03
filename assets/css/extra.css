@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 /* Minimal personal homepage */
 
@@ -47,14 +47,9 @@
   text-decoration: underline;
 }
 
-/* ========================================
-   TYPOGRAPHY
-   Manrope + Inter
-   ======================================== */
-
 /* Main body and supporting text */
 .md-typeset {
-  font-family: 'Space Grotesk', sans-seri !important;
+  font-family: 'Space Grotesk', sans-serif !important;
   font-size: clamp(4.5rem, 11vw, 8.5rem);
   font-weight: 500;
   letter-spacing: -0.01em;
@@ -65,7 +60,7 @@
 .md-typeset h2,
 .md-typeset h3,
 .md-typeset h4 {
-  font-family: 'DM+Sans', sans-serif;
+  font-family: 'DM Sans', sans-serif;
   font-weight: 500;
   letter-spacing: -0.04em;
 }
@@ -89,7 +84,7 @@
 
 /* Paragraphs and supporting information */
 .md-typeset p {
-  font-family: 'DM+Sans', sans-serif;
+  font-family: 'DM Sans', sans-serif;
   font-weight: 400;
   line-height: 1.8;
 }
