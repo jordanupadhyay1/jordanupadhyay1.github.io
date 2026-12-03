@@ -1,7 +1,7 @@
 
 # JORDAN UPADHYAY
 
-Design · Technology · Creative Exploration
+## Design · Technology · Creative Exploration
 
 A collection of work and explorations across design, visualization, data, and making.
 

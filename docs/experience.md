@@ -11,15 +11,15 @@ CHECKLIST FOR THIS PAGE:
 - [ ] Add or remove certifications
 -->
 
-# Experience & Education
+## Experience & Education
 
-## Work Experience
+### Work Experience
 
 <div class="timeline" markdown>
 
 <div class="timeline-entry" markdown>
 
-### [YOUR JOB TITLE] — [YOUR COMPANY / ORGANIZATION]
+#### [YOUR JOB TITLE] — [YOUR COMPANY / ORGANIZATION]
 *[Month Year] – [Month Year or Present] | [City, Country]*
 
 - [Describe your main responsibility or achievement in one sentence]
@@ -30,7 +30,7 @@ CHECKLIST FOR THIS PAGE:
 
 <div class="timeline-entry" markdown>
 
-### [YOUR PREVIOUS JOB TITLE] — [YOUR PREVIOUS COMPANY]
+#### [YOUR PREVIOUS JOB TITLE] — [YOUR PREVIOUS COMPANY]
 *[Month Year] – [Month Year] | [City, Country]*
 
 - [Describe your main responsibility or achievement in one sentence]
@@ -43,9 +43,9 @@ CHECKLIST FOR THIS PAGE:
 
 ---
 
-## Education
+### Education
 
-### [YOUR DEGREE] in [YOUR FIELD]
+#### [YOUR DEGREE] in [YOUR FIELD]
 **[YOUR UNIVERSITY]** | *[Year of Graduation]*
 
 [Optional: one sentence about your thesis, specialization, or coursework if relevant]

@@ -13,7 +13,7 @@ CHECKLIST FOR THIS PAGE:
 - [ ] Delete the ResearchGate row if not applicable
 -->
 
-# Contact
+## Contact
 
 I am open to work opportunities, collaborations, and project discussions.
 Feel free to reach out through any of the channels below.
