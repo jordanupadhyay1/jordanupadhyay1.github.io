@@ -32,6 +32,16 @@
   display: none;
 }
 
+/* Standalone theme toggle */
+.md-header__button[for="__palette"] {
+  position: fixed;
+  top: 24px;
+  right: 32px;
+  z-index: 100;
+  color: var(--md-default-fg-color);
+  display: flex;
+}
+
 /* Page layout */
 .md-main__inner {
   max-width: none;
